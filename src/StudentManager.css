@@ -1,0 +1,265 @@
+/* StudentManager.css */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f0f4ff 0%, #fafafa 100%);
+  font-family: 'Georgia', 'Times New Roman', serif;
+  padding: 32px 24px;
+}
+
+/* ── Header ── */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 28px;
+  background: #1a2340;
+  border-radius: 16px;
+  padding: 20px 28px;
+  color: #fff;
+  box-shadow: 0 4px 20px rgba(26, 35, 64, 0.18);
+}
+
+.logo {
+  font-size: 40px;
+}
+
+.title {
+  font-size: 26px;
+  font-weight: bold;
+  letter-spacing: 0.02em;
+  color: #f0c94b;
+}
+
+.subtitle {
+  margin-top: 4px;
+  font-size: 13px;
+  color: #a0aec0;
+}
+
+.badge {
+  margin-left: auto;
+  background: #f0c94b;
+  color: #1a2340;
+  font-weight: bold;
+  border-radius: 20px;
+  padding: 6px 18px;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+}
+
+/* ── Card ── */
+.card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 24px 28px;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+  border: 1px solid #e8eaf0;
+}
+
+.card-title {
+  margin-bottom: 18px;
+  font-size: 17px;
+  font-weight: bold;
+  color: #1a2340;
+  border-left: 4px solid #f0c94b;
+  padding-left: 12px;
+}
+
+/* ── Form ── */
+.form-row {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  align-items: flex-end;
+}
+
+.field-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 160px;
+}
+
+.label {
+  font-size: 12px;
+  font-weight: bold;
+  color: #5a6580;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.input {
+  padding: 10px 14px;
+  border: 1.5px solid #d0d5e8;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #1a2340;
+  background: #f8f9fc;
+  outline: none;
+  font-family: inherit;
+  transition: border 0.2s;
+}
+
+.input:focus {
+  border-color: #1a2340;
+  background: #fff;
+}
+
+.add-btn {
+  padding: 10px 20px;
+  background: #1a2340;
+  color: #f0c94b;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+  letter-spacing: 0.04em;
+  font-family: inherit;
+  transition: background 0.2s;
+  white-space: nowrap;
+}
+
+.add-btn:hover {
+  background: #2c3a5e;
+}
+
+.error {
+  color: #c0392b;
+  margin-top: 10px;
+  font-size: 13px;
+  font-style: italic;
+}
+
+/* ── Table ── */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.th {
+  background: #1a2340;
+  color: #f0c94b;
+  padding: 12px 16px;
+  text-align: left;
+  font-weight: bold;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.tr {
+  border-bottom: 1px solid #edf0f7;
+  transition: background 0.5s ease;
+}
+
+.tr.even { background: #ffffff; }
+.tr.odd  { background: #f9fafb; }
+.tr.highlight { background: #e6f4ea; }
+
+.td {
+  padding: 13px 16px;
+  color: #2d3748;
+}
+
+.td-center {
+  padding: 13px 16px;
+  color: #2d3748;
+  text-align: center;
+}
+
+.td-code {
+  padding: 13px 16px;
+  color: #1a2340;
+  font-weight: bold;
+  font-family: monospace;
+  letter-spacing: 0.05em;
+}
+
+.course-pill {
+  background: #eef2ff;
+  color: #3b4db8;
+  border-radius: 20px;
+  padding: 3px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.delete-btn {
+  background: #fff0f0;
+  color: #e74c3c;
+  border: 1.5px solid #f5b7b1;
+  border-radius: 7px;
+  padding: 6px 14px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: bold;
+  font-family: inherit;
+  transition: all 0.18s;
+}
+
+.delete-btn:hover {
+  background: #c0392b;
+  color: #fff;
+  border-color: #c0392b;
+}
+
+/* ── Empty State ── */
+.empty {
+  text-align: center;
+  padding: 48px 0;
+  color: #8a97b0;
+}
+
+.empty-icon {
+  font-size: 48px;
+}
+
+.empty-text {
+  font-size: 20px;
+  font-weight: bold;
+  color: #4a5568;
+  margin: 12px 0 4px;
+}
+
+.empty-hint {
+  font-size: 14px;
+  color: #a0aec0;
+}
+
+/* ── Footer ── */
+.footer {
+  text-align: center;
+  color: #a0aec0;
+  font-size: 12px;
+  margin-top: 8px;
+  letter-spacing: 0.04em;
+}
+
+/* ── Responsive ── */
+@media (max-width: 600px) {
+  .header {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .badge {
+    margin-left: 0;
+  }
+  .form-row {
+    flex-direction: column;
+  }
+}
